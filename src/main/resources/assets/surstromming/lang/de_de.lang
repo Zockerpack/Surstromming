@@ -1,0 +1,26 @@
+item.surstromming.surstromming.name=Surströmming
+item.surstromming.surstromming.tooltip1=§7Rechtsklick halten zum Essen (du wirst es bereuen)
+item.surstromming.surstromming.tooltip2=§7Schleichen + Rechtsklick zum Werfen
+entity.surstromming.thrown_surstromming.name=Geworfener Surströmming
+
+surstromming.eaten=Du riechst absolut grauenhaft.
+surstromming.effect.stench_cloud=Eine giftgrüne Wolke bildet sich um dich.
+surstromming.effect.fart_jet=Gasantrieb aktiviert.
+surstromming.effect.elder_curse=Etwas Uraltes hat gesehen, was du gerade gegessen hast.
+surstromming.effect.fish_rain=Seine Verwandten sind gekommen, um zu trauern.
+surstromming.effect.spin=Dein Kopf dreht sich von selbst um.
+surstromming.effect.vomit=Dein Magen sagt nein.
+surstromming.effect.cocktail=Dein Körper weiß nicht, wie er reagieren soll.
+surstromming.effect.lightning=Die Götter missbilligen das.
+surstromming.effect.fishworks=Fischwerk!
+surstromming.effect.fumble=Deine Hände zittern.
+surstromming.effect.shockwave=Der Gestank ist eine physische Kraft.
+surstromming.effect.scream=Du kannst nicht anders. Du musst schreien.
+
+surstromming.scream=%s schreit: "%s"
+surstromming.scream.0=JÄVLA FISK!
+surstromming.scream.1=HERREGUD, VAD ÄR DETTA?!
+surstromming.scream.2=DET LUKTAR SOM EN DÖD ÄLG!
+surstromming.scream.3=ÖPPNA ALDRIG BURKEN INOMHUS!
+surstromming.scream.4=JAG SER LJUDET!
+surstromming.scream.5=SKÅÅÅL!

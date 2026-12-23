@@ -1,0 +1,16 @@
+[
+{
+  "modid": "surstromming",
+  "name": "Surströmming",
+  "description": "Adds a can of Surströmming. Eat it and suffer something unpredictable, or throw it for a tiny, very smelly explosion.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["zocker-160"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        { "item": "minecraft:fish", "data": 0 },
+        { "item": "minecraft:rotten_flesh" },
+        { "item": "minecraft:iron_nugget" }
+    ],
+    "result": { "item": "surstromming:surstromming", "count": 2 }
+}

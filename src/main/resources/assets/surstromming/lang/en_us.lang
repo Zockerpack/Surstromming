@@ -1,0 +1,26 @@
+item.surstromming.surstromming.name=Surströmming
+item.surstromming.surstromming.tooltip1=§7Hold right-click to eat (you will regret it)
+item.surstromming.surstromming.tooltip2=§7Sneak + right-click to throw
+entity.surstromming.thrown_surstromming.name=Thrown Surströmming
+
+surstromming.eaten=You smell absolutely horrendous.
+surstromming.effect.stench_cloud=A toxic green cloud forms around you.
+surstromming.effect.fart_jet=Gas propulsion engaged.
+surstromming.effect.elder_curse=Something ancient saw what you just ate.
+surstromming.effect.fish_rain=Its relatives have come to mourn.
+surstromming.effect.spin=Your head turns around on its own.
+surstromming.effect.vomit=Your stomach says no.
+surstromming.effect.cocktail=Your body has no idea how to react.
+surstromming.effect.lightning=The gods disapprove.
+surstromming.effect.fishworks=Fishworks!
+surstromming.effect.fumble=Your hands are shaking.
+surstromming.effect.shockwave=The smell is a physical force.
+surstromming.effect.scream=You can't help it. You have to scream.
+
+surstromming.scream=%s screams: "%s"
+surstromming.scream.0=JÄVLA FISK!
+surstromming.scream.1=HERREGUD, VAD ÄR DETTA?!
+surstromming.scream.2=DET LUKTAR SOM EN DÖD ÄLG!
+surstromming.scream.3=ÖPPNA ALDRIG BURKEN INOMHUS!
+surstromming.scream.4=JAG SER LJUDET!
+surstromming.scream.5=SKÅÅÅL!
